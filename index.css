@@ -1,16 +1,23 @@
+:root
+{
+    --colormain : #5f8df1 ,#00115a ;
+    --colorfont :#050300;
+    --colorlink : #0e0edb;
+    --colortable : #adf ;
+    --colorthead : #ff9900;
+}
+
 html
 {
     height: 100%;
-    background:linear-gradient(to bottom, #5f8df1 ,#00115a );
+    background:linear-gradient(to bottom, var(--colormain));
     background-size: cover;
     scroll-behavior: smooth;
-    font-family: cursive;
 }   
 
 body
 {
-    color: white;
-    font-family: cursive;
+    color: var(--colorfont);
     font-size: 16px;
 }
 .Principal
@@ -18,11 +25,18 @@ body
     display:flex;
     align-items:center;
     gap: 20px;
+    flex-direction: column;
+}
+
+.first
+{
+    background-color: var(--colortable);
+    padding:1.4rem; 
 }
 
 a[href^="https"]
 {
-    color : #ddddff;
+    color : var(--colorlink);
     text-decoration: none;
 }
 
@@ -32,5 +46,21 @@ a[href^="https"]:hover
     text-decoration: underline;
 }
 
+.Tableaux
+{
+    background-color: var(--colortable);
+    padding:0.4rem;
+    margin-inline: auto;
+    table-layout: fixed;
+}
 
+.Tableaux table thead
+{
+    background:var(--colorthead);
+}
 
+.Systeme
+{
+    display: flex;
+    flex-direction: row;
+}
