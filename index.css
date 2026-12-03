@@ -50,7 +50,6 @@ a[href^="https"]:hover
 {
     background-color: var(--colortable);
     padding:0.4rem;
-    margin-inline: auto;
     table-layout: fixed;
 }
 
