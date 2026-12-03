@@ -19,13 +19,15 @@ body
 {
     color: var(--colorfont);
     font-size: 16px;
+    width: 100%;
 }
+
 .Principal
 {
     display:flex;
     align-items:center;
     gap: 20px;
-    flex-direction: column;
+    flex-direction: column;   
 }
 
 .first
@@ -48,6 +50,7 @@ a[href^="https"]:hover
 
 .Tableaux
 {
+    border-collapse:collapse ;
     background-color: var(--colortable);
     padding:0.4rem;
     table-layout: fixed;
@@ -59,6 +62,23 @@ a[href^="https"]:hover
 }
 
 .Systeme
+{
+    display: flex;
+    flex-direction: row;
+}
+
+.Tableaux thead th
+{
+    height : 1rem;
+    padding : 0.1rem 4.4rem ;
+}
+
+.Tableaux tbody tr th
+{
+    vertical-align: top;
+}
+
+.Lore
 {
     display: flex;
     flex-direction: row;
